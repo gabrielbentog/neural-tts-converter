@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Output files (We don't want to commit generated audio)
+output/*.mp3
+
+# OS generated files
+.DS_Store
+Thumbs.db
